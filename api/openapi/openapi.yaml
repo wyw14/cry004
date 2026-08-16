@@ -1,0 +1,16 @@
+openapi: 3.0.3
+info:
+  title: 企业统一认证与 RBAC 权限中心 API
+  version: 1.0.0
+paths:
+  /api/v1/items:
+    get:
+      responses:
+        '200': {description: scoped items}
+    post:
+      responses:
+        '201': {description: created idempotently}
+  /healthz:
+    get:
+      responses:
+        '200': {description: healthy}
